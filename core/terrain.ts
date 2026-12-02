@@ -80,7 +80,8 @@ export function terrainAt(seed: number, x: number, y: number): Terrain {
 }
 
 export function isPassable(terrain: Terrain): boolean {
-  return terrain !== "water" && terrain !== "rock" && terrain != "houseWall";
+  return terrain !== "water" && terrain !== "rock" && terrain != "houseWall" &&
+    terrain !== "body";
 }
 
 // Value noise: random numbers at coarse grid points, blended between them, so

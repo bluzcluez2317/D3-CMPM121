@@ -1,8 +1,21 @@
-# D3 starter
+# D3 Project
 
-A walking skeleton: one thin slice of a game that works from end to end. The player moves gridwise over a big seeded world, with a game core that knows nothing about Phaser and a Phaser client that presents what the core reports. Assignment instructions are on Canvas.
+A horror game where you stubble upon a body in the woods and try to get back home while trying to solve the murder.
 
-Install [Deno](https://docs.deno.com/runtime/getting_started/installation/) and [Git](https://git-scm.com/downloads). Create your own repository from this template, clone it, open a terminal in that folder, and run `deno task setup` once. Run `deno task dev` and open the local URL printed in the terminal (normally `http://localhost:3000`). Arrow keys move. Add `?seed=7` to the URL for another world. Open the repository folder itself in VS Code, not a parent folder, and accept the recommended Deno extension. If Phaser still shows errors or `any` after `deno task setup`, type or save in that file once.
+Made by: Blu Hernandez Campos and Jade Gardner
+
+## How to Play
+
+[Link to Play](https://bluzcluez2317.github.io/D3-CMPM121/)
+
+To run locally clone the repo and run `deno task setup` and `deno task dev`
+
+Use arrow keys to navigate the map. Find the note pieces to solve the mystery and repair your boat to get out while keeping your light ablaze. Use the buttons to craft items once you get enough supplies.
+
+## For Developers
+
+To add a new item add the item name in type Item located in items.ts. In that same file add the item name and the number of things needed to craft that item in QUOTAS.
+In index.html add a button for the recipe in the div with the id crafting.
 
 ## Two folders, two rules
 
@@ -76,6 +89,8 @@ The commit hook and the GitHub Pages workflow both run `deno task ci`. See each 
 Read the first failing command in the output, fix what it reports, and rerun `deno task ci`. If a hook or tool stalls you, ask course staff with the failing command and its error text.
 
 ## Credits
+
+Blu Hernandez Campos and Jade Gardner
 
 Tooling adapted from the [CMPM 121 Fall 2026 D2 starter](https://github.com/ucsc-cmpm-121-f26/d2-starter), with the Phaser setup following the instructor's E4 starter. Those repositories have no explicit repository license; no new license is assigned to that material. The D3 scaffold was instructor-directed and authored with Anthropic Claude agent assistance. Dependencies retain their respective licenses.
 
